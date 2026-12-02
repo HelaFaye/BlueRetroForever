@@ -74,5 +74,6 @@ This is an active fork of BlueRetro for retro-console controller and peripheral 
 - Keep changes aligned with the upstream BlueRetro/BlueRetroForever project. Submit reusable fixes upstream and preserve original notices and protocol attribution.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent repository is `bherdm/BlueRetroForever`. Canonical source repository: `darthcloud/BlueRetro`.
 
 Active fork of archived BlueRetro: review the true parent repository and relevant BlueRetro forks independently. Keep controller and console protocol support traceable to upstream commits.
